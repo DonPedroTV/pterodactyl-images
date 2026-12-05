@@ -3,7 +3,7 @@ name: build java_graalvm_ee
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 17 1,15 * *" 
+    - cron: "0 10 1,15 * *" # 1st and 15th of the month, staggered between workflows
   push:
     branches:
       - main
@@ -27,6 +27,7 @@ jobs:
       COMPOSE_HTTP_TIMEOUT: 120
     strategy:
       fail-fast: false
+      max-parallel: 2
       matrix:
         tag:
           - 17

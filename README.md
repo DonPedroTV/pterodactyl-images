@@ -59,6 +59,8 @@ Navigate to `Admin Panel -> Nests -> Select your egg`. Add Docker image URL(s) f
 
 ## Java Images
 
+> All images below, including Java 27, work with Pterodactyl (as well as Pelican and WISP).
+
 > **Note**: The first four Java distributions (Amazon Corretto, Eclipse Temurin, Azul Zulu, and GraalVM) are my personal preferences for most use cases. Additionally, many users consider Azul Zulu to be one of the most performant Java distributions available.
 
 ### Java Amazon Corretto (AMD64/ARM64)
@@ -108,6 +110,7 @@ Navigate to `Admin Panel -> Nests -> Select your egg`. Add Docker image URL(s) f
 | Java 24 | `ghcr.io/donpedrotv/pterodactyl-images:java_24_zulu` |
 | Java 25 (LTS) | `ghcr.io/donpedrotv/pterodactyl-images:java_25_zulu` |
 | Java 26 | `ghcr.io/donpedrotv/pterodactyl-images:java_26_zulu` |
+| Java 27 | `ghcr.io/donpedrotv/pterodactyl-images:java_27_zulu` |
 
 ### Java GraalVM (AMD64/ARM64)
 
@@ -184,6 +187,7 @@ These are [Shipilev experimental builds](https://builds.shipilev.net/). If you'r
 | Java 17 (LTS) | `ghcr.io/donpedrotv/pterodactyl-images:java_17_shenandoah` |
 | Java 21 (LTS) | `ghcr.io/donpedrotv/pterodactyl-images:java_21_shenandoah` |
 | Java 25 (LTS) | `ghcr.io/donpedrotv/pterodactyl-images:java_25_shenandoah` |
+| Java 27 | `ghcr.io/donpedrotv/pterodactyl-images:java_27_shenandoah` |
 
 
 ## Node.js (AMD64/ARM64)
